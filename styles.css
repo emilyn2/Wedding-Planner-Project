@@ -1,0 +1,21 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center; 
+  background-color:#faead6;
+  margin-top: 60px
+}
+
+button { 
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center; 
+  font-size: 1.2em; 
+  background-color:#4fa8ab;
+  padding: 10px 20px; 
+  border: none; 
+  border-radius: 8px;
+  cursor: pointer; 
+}
+
+button:hover { 
+  background-color:#b0e0e6
+}
